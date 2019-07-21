@@ -4,10 +4,10 @@ This game is in very early stages of development, so more scripts will be added 
 **Current scripts in the repository:**
 * _CameraFollow (Allows the camera to track the player)_
 * _Enemy (Foundation for all enemy types)_
-*_MeleeEnemy (Unique behaviour and attributes of the melee enemy type)_
-*_NewBehaviourScript (Used to spawn projectiles)_
-*_Player (Player behaviour and attributes)_
-*_Projectile (Projectile behaviour and attributes)_
+* _MeleeEnemy (Unique behaviour and attributes of the melee enemy type)_
+* _NewBehaviourScript (Used to spawn projectiles)_
+* _Player (Player behaviour and attributes)_
+* _Projectile (Projectile behaviour and attributes)_
 
 
 
