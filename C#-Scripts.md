@@ -1,1 +1,0 @@
-This is where the notes for the C# scripts will be located.
